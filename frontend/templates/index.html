@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 class="title">AI Resume Analyzer</h1>
+    <p class="subtitle">Upload your Resume and (Optional) Job Description</p>
+
+    <!-- Upload Form -->
+    <form id="uploadForm" method="POST" enctype="multipart/form-data">
+
+        <!-- Drag & Drop Upload Box (Resume) -->
+        <div class="drop-area" id="resumeDrop">
+            <p>📄 Drop Resume (PDF) Here or Click to Upload</p>
+            <input type="file" id="resumeInput" name="resume" accept="application/pdf" required>
+        </div>
+
+        <!-- Drag & Drop Upload Box (JD) -->
+        <div class="drop-area" id="jdDrop">
+            <p>📝 Drop Job Description (PDF) Here or Click to Upload</p>
+            <input type="file" id="jdInput" name="jd" accept="application/pdf">
+        </div>
+
+        <button type="submit" class="analyze-btn">Analyze</button>
+
+        <!-- Loader -->
+        <div id="loader" class="loader" style="display:none;"></div>
+    </form>
+
+    {% if data %}
+    <div class="results">
+        <h2>Analysis Results</h2>
+
+        <!-- Dashboard Metrics -->
+        <div class="card-grid">
+
+            <div class="card">
+                <div class="icon">🎯</div>
+                <div class="metric-value">{{data.match_score}}%</div>
+                <div class="metric-label">Match Score</div>
+            </div>
+
+            <div class="card">
+                <div class="icon">💼</div>
+                <div class="metric-value">{{data.years_experience}}</div>
+                <div class="metric-label">Years Experience</div>
+            </div>
+
+        </div>
+
+        <h3>Missing Keywords</h3>
+        <p class="keywords">
+            {% if data.missing_keywords %}
+            {{ data.missing_keywords }}
+            {% else %}
+            None 🎉
+            {% endif %}
+        </p>
+
+        <h3>Suggestions</h3>
+        <ul class="suggestions">
+            {% for s in data.suggestions %}
+            <li>{{ s }}</li>
+            {% endfor %}
+        </ul>
+
+        <a class="download-btn" href="/{{data.report_file}}" download>Download Report</a>
+    </div>
+    {% endif %}
+
+</div>
+
+
+<!-- JavaScript for Loader + Drag-and-Drop -->
+<script>
+    const form = document.getElementById('uploadForm');
+    const loader = document.getElementById('loader');
+
+    form.addEventListener("submit", () => {
+        loader.style.display = "block";
+    });
+
+    function setupDropArea(dropAreaId, inputId) {
+        const dropArea = document.getElementById(dropAreaId);
+        const input = document.getElementById(inputId);
+
+        dropArea.addEventListener("click", () => input.click());
+
+        dropArea.addEventListener("dragover", (e) => {
+            e.preventDefault();
+            dropArea.classList.add("dragover");
+        });
+
+        dropArea.addEventListener("dragleave", () => {
+            dropArea.classList.remove("dragover");
+        });
+
+        dropArea.addEventListener("drop", (e) => {
+            e.preventDefault();
+            dropArea.classList.remove("dragover");
+
+            const file = e.dataTransfer.files[0];
+            if (file && file.type === "application/pdf") {
+                input.files = e.dataTransfer.files;
+                dropArea.querySelector("p").innerText = "📄 " + file.name;
+            }
+        });
+
+        input.addEventListener("change", () => {
+            if (input.files[0]) {
+                dropArea.querySelector("p").innerText = "📄 " + input.files[0].name;
+            }
+        });
+    }
+
+    setupDropArea("resumeDrop", "resumeInput");
+    setupDropArea("jdDrop", "jdInput");
+</script>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+
+ATS Match Score: 78
+Years of Experience: 10
+
+Must-Have Skills Found:
+{'automation_tools': ['selenium', 'restassured', 'postman'], 'languages': ['java', 'python'], 'frameworks': ['testng', 'junit', 'bdd', 'cucumber'], 'ci_cd': ['jenkins', 'azure devops']}
+
+Nice-to-Have Skills Found:
+{'containers': ['docker', 'kubernetes'], 'ai_testing': ['genai', 'rag']}
+
+Missing Keywords:
+['test lead', 'coordination', 'governance', 'csv', 'gxp', 'enterprise scale', 'upskill']
+
+Suggestions:
+['Highlight experience coordinating multiple test teams and projects.', 'Emphasize experience with governance, reporting, and continuous improvement.', 'Include examples of working in CSV or GXP regulated environments, or equivalent.', 'Showcase experience mentoring and upskilling test engineers, fostering knowledge sharing.', 'Explicitly mention experience as a Test Lead.']

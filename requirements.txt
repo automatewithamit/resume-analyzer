@@ -1,0 +1,21 @@
+# Backend & API Frameworks
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+# Flask Web App
+flask
+Jinja2
+
+# Environment Variables
+python-dotenv
+
+# Doctly SDK
+doctly
+
+# Google Gemini API
+google-generativeai
+
+# Utilities
+requests

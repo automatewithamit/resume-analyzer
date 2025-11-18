@@ -1,0 +1,235 @@
+/* ===========================
+   GLOBAL
+=========================== */
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #ffffff);
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* ===========================
+   MAIN CONTAINER
+=========================== */
+.container {
+    max-width: 900px;
+    width: 100%;
+    text-align: center;
+}
+
+/* ===========================
+   TITLES
+=========================== */
+.title,
+.title-main {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #0d47a1;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* ===========================
+   DROP AREA (Homepage)
+=========================== */
+.drop-area {
+    border: 2px dashed #0d47a1;
+    padding: 25px;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    background: #f7faff;
+    transition: 0.3s;
+}
+
+.drop-area.dragover {
+    background: #e3f2fd;
+    border-color: #1565c0;
+}
+
+.drop-area p {
+    margin: 0;
+    font-size: 1rem;
+    color: #0d47a1;
+    font-weight: 600;
+}
+
+.drop-area input {
+    display: none;
+}
+
+/* ===========================
+   ANALYZE BUTTON
+=========================== */
+.analyze-btn {
+    width: 100%;
+    padding: 14px;
+    background: #0d47a1;
+    color: #fff;
+    border: none;
+    font-size: 1.2rem;
+    font-weight: 700;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.25s ease-in-out;
+}
+
+.analyze-btn:hover {
+    background: #1565c0;
+    transform: translateY(-2px);
+}
+
+/* ===========================
+   LOADER
+=========================== */
+.loader {
+    margin: 20px auto;
+    border: 5px solid #ddd;
+    border-top: 5px solid #0d47a1;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spinner 0.8s linear infinite;
+}
+
+@keyframes spinner {
+    to { transform: rotate(360deg); }
+}
+
+/* ===========================
+   RESULTS PAGE
+=========================== */
+
+/* Section Container */
+.result-section {
+    background: #fff;
+    border-radius: 14px;
+    padding: 30px;
+    margin-top: 30px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+}
+
+/* Score Cards FIXED */
+.card-grid,
+.card-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.card {
+    flex: 1;
+    background: #e8f0fe;
+    padding: 20px;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.icon {
+    font-size: 2rem;
+}
+
+.metric-value,
+.score {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #0d47a1;
+}
+
+.metric-label,
+.label {
+    font-size: 1rem;
+    color: #555;
+}
+
+/* ===========================
+   TAGS (Missing Keywords)
+=========================== */
+.tag {
+    display: inline-block;
+    background: #e8f0fe;
+    color: #1a73e8;
+    padding: 7px 14px;
+    margin: 6px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.no-missing {
+    font-size: 1.2rem;
+    color: #2e7d32;
+    font-weight: 600;
+}
+
+/* ===========================
+   SUGGESTIONS LIST
+=========================== */
+.section-title {
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+    color: #0d47a1;
+    font-weight: 700;
+}
+
+.suggestions-list {
+    text-align: left;
+    padding-left: 20px;
+}
+
+.suggestions-list li {
+    margin: 10px 0;
+    line-height: 1.5;
+    font-size: 1rem;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+.download-btn,
+.btn-download {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #2e7d32;
+    color: #fff !important;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-download:hover,
+.download-btn:hover {
+    background: #1b5e20;
+}
+
+.back-btn,
+.btn-back {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #0d47a1;
+    color: #fff !important;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: 600;
+}
+
+.btn-back:hover,
+.back-btn:hover {
+    background: #1565c0;
+}
+.powered-by {
+    margin-top: 15px;
+    font-size: 0.95rem;
+    color: #0d47a1;
+    opacity: 0.8;
+}

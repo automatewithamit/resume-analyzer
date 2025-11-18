@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Analysis Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1 class="title-main">📊 Analysis Results</h1>
+
+    <!-- SCORE CARDS -->
+    <div class="card-container">
+        <div class="card">
+            <div class="score">{{ data.match_score }}%</div>
+            <div class="label">Match Score</div>
+        </div>
+
+        <div class="card">
+            <div class="score">{{ data.years_experience }}</div>
+            <div class="label">Years Experience</div>
+        </div>
+    </div>
+
+    <!-- MISSING KEYWORDS -->
+    <div class="section">
+        <h2 class="section-title">🔍 Missing Keywords</h2>
+        {% if data.missing_keywords and data.missing_keywords|length > 0 %}
+        {% for keyword in data.missing_keywords %}
+        <span class="tag">{{ keyword }}</span>
+        {% endfor %}
+        {% else %}
+        <p class="no-missing">🎉 No missing keywords! Excellent match.</p>
+        {% endif %}
+    </div>
+
+    <!-- SUGGESTIONS -->
+    <div class="section">
+        <h2 class="section-title">💡 Suggestions to Improve Your Resume</h2>
+        <ul class="suggestions-list">
+            {% for s in data.suggestions %}
+            <li>{{ s }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <!-- DOWNLOAD REPORT -->
+    <a class="btn btn-download" href="/{{ data.report_file }}" download>⬇ Download Full Report</a>
+
+    <a class="btn btn-back" href="/">← Analyze Another Resume</a>
+    <div class="powered-by">
+        🔥 Powered by <strong>Doctly.ai + automatewithamit </strong>
+    </div>
+</div>
+
+</body>
+</html>

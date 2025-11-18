@@ -1,0 +1,15 @@
+
+ATS Match Score: 75
+Years of Experience: 10
+
+Must-Have Skills Found:
+{'automation_tools': ['selenium', 'restassured', 'postman'], 'languages': ['java', 'python'], 'frameworks': ['testng', 'junit', 'bdd', 'cucumber'], 'ci_cd': ['jenkins', 'azure devops']}
+
+Nice-to-Have Skills Found:
+{'containers': ['docker', 'kubernetes'], 'ai_testing': ['genai', 'rag']}
+
+Missing Keywords:
+['test manager', 'governance', 'reporting', 'test planning', 'SDLC', 'STLC', 'ATDD', 'acceptance tests', 'Dynamics 365', 'ERP', 'WMS', 'CRM', 'eCommerce', 'digital platforms', 'mobile applications', 'HRIS', 'SAP', 'GXP', 'ISO finance standards', 'non functional testing', 'stakeholder management']
+
+Suggestions:
+['Highlight experience in coordinating testing across multiple projects, emphasizing leadership and project management skills.', 'Quantify achievements with metrics related to test coverage, defect reduction, and efficiency gains.', 'Showcase experience in defining and implementing test automation strategies, aligning with both agile and waterfall methodologies.', 'Elaborate on experience with CI/CD pipelines and Azure DevOps, emphasizing proficiency in build automation and continuous testing.', 'Incorporate keywords related to governance, reporting, and test planning to align with job requirements.', 'Emphasize experience working in diverse technology landscapes like ERP, WMS, CRM, or SAP.', 'Showcase knowledge of SDLC and STLC.']

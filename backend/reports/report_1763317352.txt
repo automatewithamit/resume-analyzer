@@ -1,0 +1,15 @@
+
+ATS Match Score: 72
+Years of Experience: 10
+
+Must-Have Skills Found:
+{'automation_tools': ['selenium', 'restassured', 'postman'], 'languages': ['java', 'python'], 'frameworks': ['testng', 'junit', 'bdd', 'cucumber'], 'ci_cd': ['jenkins', 'azure devops']}
+
+Nice-to-Have Skills Found:
+{'containers': ['docker', 'kubernetes'], 'ai_testing': ['genai', 'rag']}
+
+Missing Keywords:
+['Test Manager', 'PMO', 'Governance', 'Continuous Improvement', 'Automation First Mindset', 'Scalability', 'Compatibility', 'Milestones', 'Delivery Targets', 'Estimation Activities', 'Portfolio Test Reports', 'Functional Test Lead', 'Process Enhancements', 'Tooling Enhancements', 'Delivery Focused', 'Quality Driven Approach', 'SDLC', 'STLC', 'ATDD', 'Acceptance Tests', 'Microsoft Dynamics 365', 'ISTQB', 'ERP', 'WMS', 'CRM', 'E-commerce', 'Digital Platforms', 'Mobile Applications', 'HRIS', 'SAP', 'GXP', 'ISO Finance Standards', 'Non Functional Testing', 'Knowledge Sharing', 'Stakeholder Management']
+
+Suggestions:
+['Highlight experience with Test Management and Governance.', 'Emphasize your understanding of SDLC and STLC.', 'Explicitly mention experience with Agile and Waterfall methodologies, detailing projects using each.', 'Quantify achievements related to test efficiency and defect reduction.', 'Include specific examples of successful stakeholder management.', 'Detail experience with CSV or GXP regulated environments if applicable.', 'Mention experience with ERP, WMS, CRM, Ecommerce, Digital Platforms, Mobile Applications, HRIS or SAP if applicable.', 'Elaborate on experience with specific non-functional testing types.', 'Showcase experience with mentorship and upskilling test engineers.']
